@@ -34,3 +34,9 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# contracts
+contracts/artifacts/
+contracts/cache/
+contracts/node_modules/
+.env
